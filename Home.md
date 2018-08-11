@@ -15,15 +15,14 @@ Running nextcloud instance configured with the Nextcloud Airavata App hosted at 
 [Nextcloud Server](http://149.165.156.34)
 
 Test credentials: \
-                  username: airavatauser \
-                  password: Airavata!123 
+To get the test credentials please contact my email: karankotz@gmail.com 
 
 The users can login to the nextcloud instance if they create the account at the following link: \
-[Seagrid Create Account](https://dev.seagrid.org/)
+https://dev.seagrid.org/
 
 ## Pull requests:
 1> Integration of the SEAGrid rich client to upload and download the files from the nextcloud. Airavata users can login and run the experiment with the seagrid rich client. The necessary changes were made in the seagrid rich client in order to upload, download and retrieve the files from the nextcloud server replacing the SFTP authentication with the nextcloud API.\
-[seagrid-rich-client changes](https://github.com/SciGaP/seagrid-rich-client/pull/5)
+https://github.com/SciGaP/seagrid-rich-client/pull/5
 
 2> Nextcloud App Pull Request 
 To achieve the authentication the nextcloud app was developed with one of the Apache developer, and the pull request submitted to modify the app in order to talk to get the users authenticated from the oAuth token is at the following link.\
@@ -41,7 +40,6 @@ https://github.com/a-schild/nextcloud-java-api/pull/11
 
 ## Mailing List Communications Link:
 [Apache Dev List eMails communicated](https://markmail.org/search/?q=airavata+karan+kotabagi#query:airavata%20karan%20kotabagi%20from%3A%22Kotabagi%2C%20Karan%22%20order%3Adate-forward+page:1+state:facets)
-
 
 ## End to End Demo from the Seagrid-rich-client
 
