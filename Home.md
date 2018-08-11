@@ -27,16 +27,17 @@ The users can login to the nextcloud instance if they create the account at the 
 
 2> Nextcloud App Pull Request 
 To achieve the authentication the nextcloud app was developed with one of the Apache developer, and the pull request submitted to modify the app in order to talk to get the users authenticated from the oAuth token is at the following link.\
+https://github.com/DImuthuUpe/airavata-nextcloud-app/pull/1
 
 3> Implementation of the WebDAV Adapater in Apache Airavata 
 In order to fulfill the advanced data transfer use cases the WebDAV adapter is implemented with all the details as mentioned in the pull request description at the following link.\
-[Implementation of WebDAV Adapter in Apache Airavata](https://github.com/apache/airavata/pull/205)
+https://github.com/apache/airavata/pull/205
 
 4> Implementation of the client changes for the PGA admin portal to add a new data movement interface and support WebDAV Adapter in the airavata-php-gateway repository.\
-[PGA Data Movement Interface Changes to support WebDAV Adapter](https://github.com/apache/airavata-php-gateway/pull/83)
+https://github.com/apache/airavata-php-gateway/pull/83
 
 5> Additional pull request contributed to the nextcloud java-api repository to download the files and folders in the backend modules.
-[API Methods to download the file and folder.](https://github.com/a-schild/nextcloud-java-api/pull/11)
+https://github.com/a-schild/nextcloud-java-api/pull/11
 
 ## Mailing List Communications Link:
 [Apache Dev List eMails communicated](https://markmail.org/search/?q=airavata+karan+kotabagi#query:airavata%20karan%20kotabagi%20from%3A%22Kotabagi%2C%20Karan%22%20order%3Adate-forward+page:1+state:facets)
@@ -44,7 +45,7 @@ In order to fulfill the advanced data transfer use cases the WebDAV adapter is i
 
 ## End to End Demo from the Seagrid-rich-client
 
-##
+## Challenges Faced
 
 
 
