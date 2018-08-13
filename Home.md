@@ -18,7 +18,7 @@ Test credentials: \
 To get the test credentials please contact my email: karankotz@gmail.com 
 
 The users can login to the nextcloud instance if they create the account at the following link: \
-https://dev.seagrid.org/
+https://dev.seagrid.org/ and contact the dev list <dev@airavata.apache.org> for the approval.
 
 ## Pull requests:
 1> Integration of the SEAGrid rich client to upload and download the files from the nextcloud. Airavata users can login and run the experiment with the seagrid rich client. The necessary changes were made in the seagrid rich client in order to upload, download and retrieve the files from the nextcloud server replacing the SFTP authentication with the nextcloud API.\
