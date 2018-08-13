@@ -69,9 +69,9 @@ https://youtu.be/hn0eQcGbYPs
 The client side changes of the two other portals in the PGA (php-portal) and the Django portal need to be carried out to upload and download the files to and fro from the nextcloud instance and need to be tested with the end-to-end flow.
 
 ## Acknowledgements 
-Suresh Marru
-Sachin Kariyattin
-Dimuthu Upeksha
+Suresh Marru \
+Sachin Kariyattin \
+Dimuthu Upeksha \
 
 
 
