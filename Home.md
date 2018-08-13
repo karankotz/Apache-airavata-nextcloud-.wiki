@@ -48,9 +48,9 @@ https://github.com/a-schild/nextcloud-java-api/pull/11
 
 ### Nextcloud Issues raised and communications:
 [Activity in the Nextcloud Community] - https://help.nextcloud.com/u/Karan_Kotabagi/activity
-[Github Issues Raised] - 
-
-
+[Github Issues Raised] - https://github.com/nextcloud/server/issues/9637
+                         https://github.com/felixrupp/user_cas/issues/25
+                         https://github.com/a-schild/nextcloud-java-api/issues/10
 
 ## End to End Demo from the Seagrid-rich-client
 
