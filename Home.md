@@ -50,7 +50,7 @@ https://github.com/a-schild/nextcloud-java-api/pull/11
 [Activity in the Nextcloud Community] - https://help.nextcloud.com/u/Karan_Kotabagi/activity \
 [Github Issues Raised] - https://github.com/nextcloud/server/issues/9637 \
                          https://github.com/felixrupp/user_cas/issues/25 \
-                         https://github.com/a-schild/nextcloud-java-api/issues/10 \
+                         https://github.com/a-schild/nextcloud-java-api/issues/10 
 
 ## End to End Demo from the Seagrid-rich-client
 
@@ -63,7 +63,7 @@ https://youtu.be/hn0eQcGbYPs
 
 
 ## Future work 
-The client side changes of the two other portals in the PGA (php-portal) and the Django portal need to be carried out to upload and download the files from the nextcloud instance and need to be tested with the end-to-end flow.
+The client side changes of the two other portals in the PGA (php-portal) and the Django portal need to be carried out to upload and download the files to and fro from the nextcloud instance and need to be tested with the end-to-end flow.
 
 
 
