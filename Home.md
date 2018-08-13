@@ -6,7 +6,7 @@ The goal of this project is to design and implement a Nextcloud module and repla
 **View Complete Proposal**\
 https://docs.google.com/document/d/1yAyA1xXTWT6keco2nNtzAcSc6e5wEouV-3sZfY8_gG8/edit?usp=sharing
 
-## Data Flow Diagram
+## Flow Diagram
 
 
 ## Work Description 
