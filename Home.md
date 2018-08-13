@@ -44,6 +44,16 @@ https://github.com/a-schild/nextcloud-java-api/pull/11
 ## End to End Demo from the Seagrid-rich-client
 
 ## Challenges Faced
+The major challenge was the authentication of the nextcloud with the OAuth token. The nextcloud doesn't have the ability at present to authenticate the users via external OAuth token and while in the project this was the hardest task. 
+In order to get this issue resolved, I have raised multiple issues and co-ordinated with the Nextcloud developers as in the following links.
+ 
+
+In order to overcome this I had developed a validation API that will connect the nextcloud instance and the validate the OAuth token using the token introspection endpoint in the 
+
+
+## Future work 
+The client side changes of the two other portals in the PGA (php-portal) and the Django portal need to be carried out to upload and download the files from the nextcloud instance and need to be tested with the end-to-end flow.
+
 
 
 
