@@ -47,8 +47,10 @@ https://github.com/a-schild/nextcloud-java-api/pull/11
 The major challenge was the authentication of the nextcloud with the OAuth token. The nextcloud doesn't have the ability at present to authenticate the users via external OAuth token and while in the project this was the hardest task. 
 In order to get this issue resolved, I have raised multiple issues and co-ordinated with the Nextcloud developers as in the following links.
  
+In order to overcome this I had developed a validation API that will connect the nextcloud instance and the validate the OAuth token using the token introspection endpoint of the Keycloak and this code was developed as the part of the first phase (later this was used to build and contribute to the nextcloud-app that we have developed for the Airavata, at the pull request https://github.com/nextcloud/server/issues/9637) and demo for the first phase can be found at the following link: 
+https://www.youtube.com/watch?v=hn0eQcGbYPs&t=405s
 
-In order to overcome this I had developed a validation API that will connect the nextcloud instance and the validate the OAuth token using the token introspection endpoint in the 
+Validation API code Pull request to the Airavata Sandbox:
 
 
 ## Future work 
