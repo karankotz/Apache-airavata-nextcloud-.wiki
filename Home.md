@@ -62,12 +62,16 @@ https://github.com/a-schild/nextcloud-java-api/issues/10
 The major challenge was the authentication of the nextcloud with the OAuth token. The nextcloud doesn't have the ability at present to authenticate the users via external OAuth token and while in the project this was the hardest task. 
 In order to get this issue resolved, I raised multiple issues and co-ordinated with the Nextcloud developers as mentioned in the communications section.
  
-In order to overcome this I had developed a validation API that will connect the nextcloud instance and the validate the OAuth token using the token introspection endpoint of the Keycloak and this code was developed as the part of the first phase (later this was used to build and contribute to the nextcloud-app that we have developed for the Airavata, at the pull request https://github.com/nextcloud/server/issues/9637) and demo for the first phase can be found at the following link: 
+In order to overcome this a validation API was developed that will connect the nextcloud instance and the validate the OAuth token using the token introspection endpoint of the Keycloak and this code was developed as the part of the first phase (later this was used to build and contribute to the nextcloud-app that we have developed for the Airavata, at the pull request https://github.com/nextcloud/server/issues/9637) and demo for the first phase can be found at the following link: 
 https://youtu.be/hn0eQcGbYPs
 
 ## Future work 
 The client side changes of the two other portals in the PGA (php-portal) and the Django portal need to be carried out to upload and download the files to and fro from the nextcloud instance and need to be tested with the end-to-end flow.
 
+## Acknowledgements 
+Suresh Marru
+Sachin Kariyattin
+Dimuthu Upeksha
 
 
 
