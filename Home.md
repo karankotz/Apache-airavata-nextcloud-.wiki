@@ -37,10 +37,11 @@ https://github.com/apache/airavata/pull/205
 4> Implementation of the client changes for the PGA admin portal to add a new data movement interface and support WebDAV Adapter in the airavata-php-gateway repository.\
 https://github.com/apache/airavata-php-gateway/pull/83
 
-5> Additional pull request contributed to the nextcloud java-api repository to download the files and folders in the backend modules.
+5> Additional pull request contributed to the nextcloud java-api repository to download the files and folders in the backend modules. \
 https://github.com/a-schild/nextcloud-java-api/pull/11
 
-6> Validation API developed to connect the nextcloud with the Keycloak and enable the authentication via WebDAV using the OAuth token, this was developed in the phase 1 and later the same code is used to modify and run the nextcloud-airavata app developed in the phase 2.
+6> Validation API developed to connect the nextcloud with the Keycloak and enable the authentication via WebDAV using the OAuth token, this was developed in the phase 1 and later the same code is used to modify and run the nextcloud-airavata app developed in the phase 2. \
+https://github.com/apache/airavata-sandbox/pull/38
 
 
 ## Mailing List Communications Link:
