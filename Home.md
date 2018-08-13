@@ -47,10 +47,10 @@ https://github.com/a-schild/nextcloud-java-api/pull/11
 [Apache Dev List eMails communicated](https://markmail.org/search/?q=airavata+karan+kotabagi#query:airavata%20karan%20kotabagi%20from%3A%22Kotabagi%2C%20Karan%22%20order%3Adate-forward+page:1+state:facets)
 
 ### Nextcloud Issues raised and communications:
-[Activity in the Nextcloud Community] - https://help.nextcloud.com/u/Karan_Kotabagi/activity
-[Github Issues Raised] - https://github.com/nextcloud/server/issues/9637
-                         https://github.com/felixrupp/user_cas/issues/25
-                         https://github.com/a-schild/nextcloud-java-api/issues/10
+[Activity in the Nextcloud Community] - https://help.nextcloud.com/u/Karan_Kotabagi/activity \
+[Github Issues Raised] - https://github.com/nextcloud/server/issues/9637 \
+                         https://github.com/felixrupp/user_cas/issues/25 \
+                         https://github.com/a-schild/nextcloud-java-api/issues/10 \
 
 ## End to End Demo from the Seagrid-rich-client
 
