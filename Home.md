@@ -7,7 +7,7 @@ The goal of this project is to design and implement a Nextcloud module and repla
 https://docs.google.com/document/d/1yAyA1xXTWT6keco2nNtzAcSc6e5wEouV-3sZfY8_gG8/edit?usp=sharing
 
 ## Flow Diagram
-
+![Flow Diagram - Apache Airavata Nextcloud Data Transfer Use Cases](https://github.com/karankotz/Apache-airavata-nextcloud-/blob/master/Flow%20Diagram.png)
 
 ## Work Description 
 The first step of the project was to set-up the nextcloud and start the nextcloud with the users being able to login to the nextcloud server. At first, the nextcloud was configured to login with the keycloak and the user-saml app to enable the single-sign on so as to integrate the nextcloud with the apache airavata as airavata client users currently get authenticated with the Keycloak user backend.
