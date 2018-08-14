@@ -1,7 +1,7 @@
 # Google Summer of Code 2018 - Integrate NextCloud for Apache Airavata's Data Transfer Use Cases 
 
 ## Project Proposal
-The goal of this project is to design and implement a Nextcloud module and replace the existing transfer of the files from the client applications via Hypertext Transfer Protocol (HTTP) and Secure File Transfer Protocol (SFTP) with the API’s of this module. The existing protocols to transfer the uploaded files via client application window differ from each other and run in different ways to establish the connection and transfer the files. The existing mechanisms involve the HTTP and SFTP in order to transfer the files from the client window. To effectively enable the unified mechanism and collaboration of the files with the quick and reliable way we plan to implement the file upload using Nextcloud API. The API’s of the Nextcloud will be targeted in order to transfer the files from the client window and save the files to the Nextcloud. The Nextcloud enables the developers to reliably establish and support an unified mechanism to transfer the files from different clients running on the different platforms. \
+The goal of this project is to design and implement a Nextcloud module and replace the existing transfer of the files from the client applications via Hypertext Transfer Protocol (HTTP) and Secure File Transfer Protocol (SFTP) with the API’s of this module. The existing protocols to transfer the uploaded files via client application window differ from each other and run in different ways to establish the connection and transfer the files. The existing mechanisms involve the HTTP and SFTP in order to transfer the files from the client window. To effectively enable the unified mechanism and collaboration of the files with the quick and reliable way we plan to implement the file upload using Nextcloud API. The API’s of the Nextcloud will be targeted in order to transfer the files from the client window and save the files to the Nextcloud. The Nextcloud enables the developers to reliably establish and support an unified mechanism to transfer the files from different clients running on the different platforms. 
 
 **View Complete Proposal**\
 https://docs.google.com/document/d/1yAyA1xXTWT6keco2nNtzAcSc6e5wEouV-3sZfY8_gG8/edit?usp=sharing
@@ -26,7 +26,9 @@ The users can login to the nextcloud instance if they create the account at the 
 https://dev.seagrid.org/ and contact the dev list <dev@airavata.apache.org> for the approval.
 
 ## End-to-End Demo
-https://youtu.be/5tFFXX6GfbA
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/5tFFXX6GfbA/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 ## Pull requests:
 1> Integration of the SEAGrid rich client to upload and download the files from the nextcloud. Airavata users can login and run the experiment with the seagrid rich client. The necessary changes were made in the seagrid rich client in order to upload, download and retrieve the files from the nextcloud server replacing the SFTP authentication with the nextcloud API.\
@@ -56,7 +58,7 @@ https://github.com/apache/airavata-sandbox/pull/38
 
 ### Nextcloud Issues raised and communications:
 [Activity in the Nextcloud Community] - \
-https://help.nextcloud.com/u/Karan_Kotabagi/activity \
+https://help.nextcloud.com/u/Karan_Kotabagi/activity 
 
 [Github Issues Raised] - \
 https://github.com/nextcloud/server/issues/9637 \
